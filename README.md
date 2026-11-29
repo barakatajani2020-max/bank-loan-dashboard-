@@ -17,6 +17,28 @@ A Power BI dashboard analyzing bank loan performance across branches, products, 
 - Loan Amount by Gender, Risk Score, and Branch
 - Filters for Loan Status and Branch: Abuja, Abeokuta, Abuja Central, Ibadan, Ikeja, Kano, Port Harcourt, Victoria Island
 
+- ---
+
+## Excel Practical Portfolio - Sales Analysis Dashboard
+
+I built an interactive Sales Dashboard in Excel to track business performance.
+
+**KPIs:**
+- Total Revenue: 4,379,992
+- Total Quantity Sold: 15,616
+- Average Order Value: 2,920
+
+**Insights:**
+- Best Salesperson: Bob - 796,780.5 in sales
+- Best Store: Store D - 1,205,525.87 in sales
+- Tools: Excel Pivot Tables, Slicers, Charts
+- File: EXCEL PRATICAL PORTFOLIO (2).xlsx
+
+## Business Performance Presentation - PowerPoint
+
+Business performance representation in PowerPoint showing sales and business insights.
+- File: BUSINESS PERFORMANCE REPO...
+
 ## Tools Used
 - Power BI
 - DAX measures
