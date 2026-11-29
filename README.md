@@ -1,3 +1,4 @@
+![Bank Loan Dashboard](WhatsApp%20Image%202026-11-29%20at%2006.16.16%20(1).jpeg)
 Bank Loan Dashboard
 
 A Power BI dashboard analyzing bank loan performance across branches, products, and customer segments.
